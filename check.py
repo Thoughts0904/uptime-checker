@@ -1,5 +1,7 @@
 import requests
 
+print(f"{'SITE':<40}{'STATE':<8}{'CODE':<6}TIME")
+
 with open("sites.txt") as file:
     for line in file:
         url = line.strip()
@@ -11,6 +13,6 @@ with open("sites.txt") as file:
             state = "UP"
             if response.status_code >= 400:
                 state = "DOWN"
-            print(url, state, response.status_code, ms, "ms")
+            print(f"{url:<40}{state:<8}{response.status_code:<6}{ms} ms")
         except requests.exceptions.RequestException:
-            print(url, "DOWN")
+            print(f"{url:<40}{'DOWN':<8}{'-':<6}-")
