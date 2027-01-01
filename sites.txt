@@ -4,3 +4,8 @@ https://www.wikipedia.org
 https://www.python.org
 https://www.google.com/nothing-here
 https://fake-site.invalid
+https://claude.ai
+https://www.youtube.com
+https://www.microsoft.com
+https://www.unilag.edu.ng
+https://www.makariosunlimited.com
